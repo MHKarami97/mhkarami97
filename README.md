@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MHKarami97/mhkarami97/master/assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MHKarami97/mhkarami97/master/assets/banner-light.svg">
-  <img src="https://raw.githubusercontent.com/MHKarami97/mhkarami97/master/assets/banner-light.svg" alt="Mohammad Hossein Karami — Senior .NET Developer, Full-Stack Web Developer and Open-Source Author" width="100%">
+  <img src="https://raw.githubusercontent.com/MHKarami97/mhkarami97/master/assets/banner-light.svg" alt="Mohammad Hossein Karami - Senior .NET Developer, Full-Stack Web Developer and Open-Source Author" width="100%">
 </picture>
 
 <br>
@@ -65,12 +65,12 @@
 
 I have built **30+ free web applications and tools**, including:
 
-- [Web Toolbox](https://mhkarami97.ir/en/p/mhk.webtools) — a collection of handy online utilities
-- [Fitness](https://mhkarami97.ir/en/p/mhk.sport) — workout and body-building companion
-- [Smart Solar Calendar](https://mhkarami97.ir/en/p/mhk.calender) — intelligent Persian (Jalali) calendar
-- [Finance Manager](https://mhkarami97.ir/en/p/mhk.finance) — personal finance tracking
-- [Task Manager](https://mhkarami97.ir/en/p/mhk.task) — daily task and to-do management
-- [Shirdal Market](https://mhkarami97.ir/en/p/mhk.shirdalmarket) — online marketplace
+- [Web Toolbox](https://mhkarami97.ir/en/p/mhk.webtools) - a collection of handy online utilities
+- [Fitness](https://mhkarami97.ir/en/p/mhk.sport) - workout and body-building companion
+- [Smart Solar Calendar](https://mhkarami97.ir/en/p/mhk.calender) - intelligent Persian (Jalali) calendar
+- [Finance Manager](https://mhkarami97.ir/en/p/mhk.finance) - personal finance tracking
+- [Task Manager](https://mhkarami97.ir/en/p/mhk.task) - daily task and to-do management
+- [Shirdal Market](https://mhkarami97.ir/en/p/mhk.shirdalmarket) - online marketplace
 
 Explore all projects on **[mhkarami97.ir](https://mhkarami97.ir/en)** · [Contact me](https://mhkarami97.ir/en/contact)
 
@@ -104,23 +104,23 @@ Explore all projects on **[mhkarami97.ir](https://mhkarami97.ir/en)** · [Contac
 
 ### پروژه‌های متن‌باز منتخب
 
-- **[EasyNuget/CacheManager](https://github.com/EasyNuget/CacheManager)** — مدیریت آسان کش در .NET (C#)
-- **[EasyNuget/Pool](https://github.com/EasyNuget/Pool)** — استخر اشیاء (Object Pool) ساده در .NET (C#)
-- **[DotnetTips](https://github.com/MHKarami97/DotnetTips)** — نکات .NET و ابزارهای Data Reader (TypeScript)
-- **[Finisher](https://github.com/MHKarami97/Finisher)** — قالب شروع پروژه بر پایه معماری DDD (C#)
-- **[DivisionByZeroApp](https://github.com/MHKarami97/DivisionByZeroApp)** — اپلیکیشن Division By Zero (C#)
-- **[ai-tools](https://github.com/MHKarami97/ai-tools)** — PWA آفلاین‌محور با Vue 3: تبدیل متن به گفتار فارسی (ONNX) و جداسازی صدا (Demucs ONNX)، کاملاً سمت کلاینت (TypeScript)
+- **[EasyNuget/CacheManager](https://github.com/EasyNuget/CacheManager)** - مدیریت آسان کش در .NET (C#)
+- **[EasyNuget/Pool](https://github.com/EasyNuget/Pool)** - استخر اشیاء (Object Pool) ساده در .NET (C#)
+- **[DotnetTips](https://github.com/MHKarami97/DotnetTips)** - نکات .NET و ابزارهای Data Reader (TypeScript)
+- **[Finisher](https://github.com/MHKarami97/Finisher)** - قالب شروع پروژه بر پایه معماری DDD (C#)
+- **[DivisionByZeroApp](https://github.com/MHKarami97/DivisionByZeroApp)** - اپلیکیشن Division By Zero (C#)
+- **[ai-tools](https://github.com/MHKarami97/ai-tools)** - PWA آفلاین‌محور با Vue 3: تبدیل متن به گفتار فارسی (ONNX) و جداسازی صدا (Demucs ONNX)، کاملاً سمت کلاینت (TypeScript)
 
 ### وب‌سایت و پروژه‌ها
 
 بیش از **۳۰ وب‌اپلیکیشن و ابزار رایگان** ساخته‌ام، از جمله:
 
-- [جعبه ابزار وب](https://mhkarami97.ir/p/mhk.webtools) — مجموعه‌ای از ابزارهای کاربردی آنلاین
-- [بدن‌ساز](https://mhkarami97.ir/p/mhk.sport) — همراه تمرین و بدنسازی
-- [تقویم شمسی هوشمند](https://mhkarami97.ir/p/mhk.calender) — تقویم هوشمند جلالی
-- [مدیریت مالی](https://mhkarami97.ir/p/mhk.finance) — مدیریت مالی شخصی
-- [مدیریت کارها](https://mhkarami97.ir/p/mhk.task) — مدیریت کارهای روزانه
-- [ابزارهای هوش مصنوعی](https://mhkarami97.ir/p/mhk.ai.tools) — ابزارهای هوش مصنوعی
+- [جعبه ابزار وب](https://mhkarami97.ir/p/mhk.webtools) - مجموعه‌ای از ابزارهای کاربردی آنلاین
+- [بدن‌ساز](https://mhkarami97.ir/p/mhk.sport) - همراه تمرین و بدنسازی
+- [تقویم شمسی هوشمند](https://mhkarami97.ir/p/mhk.calender) - تقویم هوشمند جلالی
+- [مدیریت مالی](https://mhkarami97.ir/p/mhk.finance) - مدیریت مالی شخصی
+- [مدیریت کارها](https://mhkarami97.ir/p/mhk.task) - مدیریت کارهای روزانه
+- [ابزارهای هوش مصنوعی](https://mhkarami97.ir/p/mhk.ai.tools) - ابزارهای هوش مصنوعی
 
 مشاهده همه پروژه‌ها در **[mhkarami97.ir](https://mhkarami97.ir)** · [تماس با من](https://mhkarami97.ir/contact)
 
