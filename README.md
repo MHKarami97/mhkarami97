@@ -11,7 +11,6 @@
 [![Website: mhkarami97.ir](https://img.shields.io/badge/Website-mhkarami97.ir-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mhkarami97.ir)
 [![Blog: blog.mhkarami97.ir](https://img.shields.io/badge/Blog-blog.mhkarami97.ir-f97316?style=for-the-badge&logo=rss&logoColor=white)](https://blog.mhkarami97.ir)
 [![LinkedIn: mhkarami97](https://img.shields.io/badge/LinkedIn-mhkarami97-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhkarami97)
-[![X (Twitter): @mhkarami97](https://img.shields.io/badge/X-@mhkarami97-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mhkarami97)
 [![Telegram: @mhkarami_97](https://img.shields.io/badge/Telegram-@mhkarami__97-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mhkarami_97)
 [![Email: mhkarami97@gmail.com](https://img.shields.io/badge/Email-mhkarami97@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhkarami97@gmail.com)
 
